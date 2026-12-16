@@ -1,155 +1,73 @@
-<div align="center">
+# E-commerce Visual Copywriting
 
-# 🛒 E-commerce Visual Copywriting
+Turn product photos and verified specifications into on-image copy, product galleries, PDPs and Amazon A+ briefs. Request one headline or a full designer handoff.
 
-### Main Images · PDP / Detail Page · Amazon Listing / A+ · On-image Copy · Image Prompts · Compliance Review
+[中文](README.md) · **English** | [Quick Start](#quick-start) · [Examples](#examples) · [Platforms](#platforms) · [Safety](#safety)
 
-**Turn fragmented product inputs into an execution-ready e-commerce visual system for designers and AI image models.**
+## Can a shopper name the product?
 
-[![Skill v3](https://img.shields.io/badge/Skill-v3.0-6f42c1)](SKILL.md)
-[![Agent Skills](https://img.shields.io/badge/Agent%20Skills-compatible-0969da)](SKILL.md)
-[![skills.sh](https://skills.sh/b/feichanggege/ecommerce-visual-copywriting-skill)](https://skills.sh/feichanggege/ecommerce-visual-copywriting-skill)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Verify](https://github.com/feichanggege/ecommerce-visual-copywriting-skill/actions/workflows/verify.yml/badge.svg)](https://github.com/feichanggege/ecommerce-visual-copywriting-skill/actions/workflows/verify.yml)
+> Revise the first image for a necklace listed as 飘带裙摆项链. We have the original name and a style reference, but no material certificate.
 
-[中文](README.md) · **English**
+**Before**　波浪贴着锁骨 — “A wave along the collarbone”
 
-[Quick Start](#-quick-start) · [Why It Exists](#-why-it-exists) · [Workflow](#-workflow) · [Platforms](#-platforms) · [Showcase](#-showcase) · [Safety](#-safety)
+**After**　飘带裙摆项链 — “Ribbon Skirt Necklace”
 
-</div>
+The revised Chinese headline keeps the supplied name and identifies the product without relying on a caption. The English wording illustrates its meaning. No metal, fit or performance claim has been added.
 
-<p align="center">
-  <img src="assets/showcase-output.svg" alt="E-commerce Visual Copywriting structured output" width="900">
-</p>
+[See the headline comparison](assets/showcase-output.svg) · [Two original names](examples/README.md#example-7首图先说商品保留原始名字)
 
-The overview is a teaching reconstruction using existing durian artwork: request → evidence ledger → execution card → visual reference. Its origin/D197 claims still need source evidence; the artwork is not a new render of the revised card. [Read the traced example](examples/durian-worked-example.md).
-
-The Skill confirms product identity and an **Evidence Ledger**, then adds supported purchase reasoning, **Style Lock**, execution cards, and production constraints. The first image identifies what is sold; benefits are secondary. Image prompts reserve whitespace by default; designers/layout tools add the final text.
-
----
-
-## ✨ Why It Exists
-
-| Common failure | How this Skill handles it |
-|---|---|
-| The first image describes a feature but never names the product | The KV1 headline names the confirmed product/category and the product is clearly shown; benefits are secondary |
-| Five images repeat the same selling point | Each image solves one purchase-decision question |
-| Specifications are copied without meaning | `Feature → Advantage → Benefit → Evidence` |
-| Reference images drift away from the real product | Reference Fidelity locks packaging, logo, structure, and specs |
-| Aggressive copy creates unsupported claims | Evidence ledger before final claims |
-| Existing pages get rebuilt from scratch | Audit/revision mode makes the minimum necessary changes |
-| Cross-border pages are literal translations | Localizes reasoning, units, scenarios, and information density |
-| Old platform knowledge is stated as current policy | Current rules are verified from official sources when needed |
-| Copy is not usable by a designer | Each image includes scene, copy, rationale, prompt, negative prompt, and evidence notes |
-
----
-
-## 🚀 Quick Start
+## Quick Start
 
 ```bash
 npx skills add feichanggege/ecommerce-visual-copywriting-skill
 ```
 
-Also see [manual installation, Claude Code marketplace, and Claude.ai ZIP upload](#installation-options).
+[Manual installation](#installation-options) for Codex, Claude Code, the Claude plugin marketplace and Claude.ai.
 
-Then ask:
+## Examples
 
-```text
-Here are the product materials, packaging images, and reference images.
-For Amazon US, create 7 listing images plus an A+ visual plan in one pass.
-For each image include the scene, English on-image copy, design rationale,
-image-generation prompt, negative prompt, and evidence notes.
-Do not invent missing facts; label assumptions explicitly.
-```
+### Ask for just the line
 
-Or simply:
+> Rewrite “Unlock more possibilities” for the second image of a kitchen rack. Its width is adjustable according to the verified manual. Give me only the final line.
 
 ```text
-Turn this product into an execution-ready main-image and PDP plan for my designer.
+Adjust to your counter width
 ```
 
----
+### Plan a gallery
 
-## 🧭 Workflow
+> Our three images all say the rack adjusts. The manual shows the adjustment mechanism and the drawing confirms an outer width of 40–60 cm. Combine repeated benefits and show me a storyboard first.
 
-First confirm what is sold and its evidence boundaries, then establish supported purchase reasons, lock the look, and write execution cards. The first image establishes product recognition.
-
-| Step | What happens | Output |
+| Buyer concern (planning hypothesis) | Frame | New information |
 |---|---|---|
-| 0 Route the task | Identify main-image, PDP or revision work; resolve a missing name through user input or authorized image-based naming; ask optional preferences once and label defaults | Scope, known inputs, assumptions and gaps |
-| 1 Verify claims | Check each selling point against product materials, recording its source and scope | Evidence ledger (Verified / Supported / Needs proof / Disallowed) |
-| 2 Find the buying reason | Choose one primary and at most one secondary driver | Conversion drivers and up to three supported purchase reasons |
-| 3 Lock the style | Fix product identity, composition, color, lighting and type so the set stays consistent | Campaign Style Lock |
-| 4 Plan the images | KV1 identifies the product first; give each later image one decision job and adapt the count | Storyboard (five is only a starting point) |
-| 5 Write each card | Visual, copy, layout, image prompt, negative constraints and evidence | Execution cards including text-rendering method and copy-spec self-check |
-| 6 Self-review | Hard blockers first, then five dimensions scored against required conditions; any dimension below 80 is rewritten, at most two rounds | Brief that passed self-review plus a self-review record; rendered images need separate acceptance |
+| What is it? | Whole product | Adjustable kitchen storage rack |
+| How does it adjust? | Demonstration | Motion shown in the manual |
+| Will it fit? | Dimension diagram | Outer width 40–60 cm, depth to check separately |
 
-> Use only the steps needed for the requested scope: One-shot avoids unnecessary pauses; Standard has one combined post-Storyboard checkpoint; optional preferences are asked once and skipped for "just do it"; a missing name still needs user input or naming authorization; finished work to review receives only necessary revisions. Without inspecting the rendered images, mark their acceptance as pending.
+Keep the demonstration and measured range distinct. The numbers apply only to this example.
 
-### Four execution modes
+### Hand off to a designer
 
-| Mode | Use when | Behavior |
-|---|---|---|
-| **Standard** | Critical evidence/direction missing, or user requests a checkpoint | Strategy/gaps → one combined checkpoint after Storyboard → execution |
-| **One-shot** | Inputs are clear or user asks for full delivery | Completes the workflow without unnecessary pauses |
-| **Audit / revision** | Existing images, copy, prompts, or PDP | Finds problems and applies minimum necessary changes |
-| **Designer handoff** | Production needs a structured brief | Outputs consistent image/module execution cards |
+> Use the attached product and packaging photos for Amazon US. Plan the gallery and A+ modules in English in one pass. Preserve the logo and packaging. Give me composition, copy, typesetting, a standalone image prompt and forbidden changes per frame.
 
-Default priority: finished work to review → Audit; designer/operator-ready brief → Handoff; sufficient inputs/evidence for this scope → One-shot; critical gaps → Standard. Source product photos alone do not trigger Audit, and three selling points are not a quota. Every complete plan/strategy/storyboard and formal audit reads the shared output contracts.
+[Output templates](references/output-contracts.md) · [More examples](examples/README.md) · [Durian artwork audit](examples/durian-worked-example.md)
 
-### What v3 adds
+## How it works
 
-- **Evidence Ledger** — classifies claims as Verified / Supported / Needs proof / Disallowed.
-- **Reference Fidelity** — defines what must stay and what may change.
-- **Negative Constraints** — blocks packaging drift, logo changes, wrong specs, text artifacts, anatomy errors, etc.
-- **Dynamic image count** — five is a default, not a hard rule.
-- **KV1 recognition first** — keep a supplied name; if absent, ask for one or obtain permission to name from the image. Use the clear, short established name as the headline. Features are secondary; hide support copy and check that the product is still identifiable. Later feature images need not repeat the name. Where overlays are disallowed or the user requests no added text, establish recognition through the real product. [Original-name examples](examples/README.md#example-7首图先说商品保留原始名字).
-- **Multi-platform playbooks** — China e-commerce + Amazon / Shopify / TikTok Shop / Temu / Shopee / Lazada.
-- **Copy limits and typography** — main image: one headline, up to two support lines and one number/evidence tag; PDP module: one headline and up to three points. Headlines: ≤12 Chinese characters/≤6 English words; main-image support: ≤18 characters/≤10 words; PDP points: ≤18 characters/≤12 words. These are defaults, not platform rules; cut or split rather than shrink type.
-- **One text method per card** — Layout-reserved (default post-production typography) or Model-rendered (only explicitly requested short text), with a copy-spec self-check and character-by-character acceptance/fallback. Keep bottom disclaimers readable and material conditions beside claims.
-- **Six conversion drivers** — visual, pain point, parameters, trust, emotion, and price/bundle/promotion with verified conditions.
-- **Cross-border localization** — rewrites purchase reasoning instead of literal translation.
-- **Hard blockers + an 80-point self-review line** — each of the five dimensions is anchored to required conditions; any dimension below 80 is rewritten (at most two rounds) and every delivery carries a self-review record. No unanchored 80/100 scoring.
-- **Mainland China advertising copy rules** — check category and legal claim scope before writing main images/PDPs. Default to no superiority marketing or medical implications; put required citation sources and conditions in visible copy, not hidden notes or small print.
+- **Copy only** returns the requested copy without process notes. Evidence and compliance checks still run.
+- **Standard detail** covers the requested planning or revision stage with a review record.
+- **Professional detail** includes execution cards and a review record for full plans and handoff.
 
----
+“Just do it” skips optional preferences. If the product is unnamed, supply its name or authorize a descriptive name from a reference image.
 
-## 📦 Deliverables
+1. Build an **Evidence Ledger** with sources, applicable SKU and conditions. Remove unsupported claims.
+2. Map buyer concerns to the storyboard, consolidate repeated frames and lock the style. **Reference Fidelity** protects the real product and packaging.
+3. Default to post-production typography. Render short text in the model only on request. Preserve no-overlay placements.
+4. Review evidence, conversion logic, hierarchy, consistency and executability. Revise any applicable dimension below 80 up to twice. Withhold anything that still fails.
 
-The Skill can produce:
+[Canonical skill](SKILL.md) · [English rules](SKILL.en.md) · [Copy quality](references/copy-quality-rules.md)
 
-- Conversion driver + up to three supported purchase reasons
-- Evidence ledger
-- `Feature → Advantage → Benefit → Evidence`
-- Campaign Style Lock
-- Main-image / PDP / Listing / A+ storyboard
-- Scene and composition descriptions
-- On-image copy
-- Original product name/category and KV1 recognition check (first image only)
-- Text-rendering method, copy-spec self-check, and text acceptance/fallback
-- Layout and disclaimer placement
-- Design rationale
-- Image-generation prompts
-- Negative prompts / forbidden changes
-- Evidence and compliance notes
-- Audit/revision reports
-- Cross-border localization
-
-A typical image set may use roles such as:
-
-```text
-Hero/KV1  → identify what is sold first; secondary benefit optional
-Benefit   → translate a feature into customer value
-Proof     → build trust with real evidence
-Scene     → create usage relevance
-Spec/CTA  → reduce selection friction
-```
-
-The actual count depends on the platform and product.
-
----
-
-## 🌍 Platforms
+## Platforms
 
 | China | Cross-border / DTC |
 |---|---|
@@ -160,128 +78,47 @@ The actual count depends on the platform and product.
 | Xiaohongshu product images / note covers | Shopee / Lazada |
 | WeChat Channels covers / WeChat Shop | Other PDP scenarios |
 
-Stable visual strategy lives in `references/platform-playbooks.md`. Time-sensitive requirements such as image restrictions, dimensions, category qualifications, or claim policies should be verified against current official platform documentation when needed.
+[Platform playbooks](references/platform-playbooks.md) cover creative strategy. Check [official sources](references/source-notes.md) for current placement, category, text and image restrictions.
 
-Douyin Shop and TikTok Shop have separate playbooks. [Official source notes](references/source-notes.md) distinguish reviewed texts, navigation entry points, markets, and access limits.
+## Showcase
 
----
-
-## 🧪 Example Requests
-
-```text
-Give me the strategy and storyboard first. Wait before final execution.
-```
-
-```text
-The inputs are complete. Deliver the full set in one pass without checkpoints.
-```
-
-```text
-Do not rebuild this PDP. Audit conversion, visual hierarchy, and compliance risks,
-then give me the minimum-change revision.
-```
-
-```text
-Use this packaging image as the source of truth. Logo, color, size, and container shape must not change.
-```
-
-```text
-Localize this Chinese PDP for Shopify US. Do not translate literally.
-```
-
-More examples: [examples/README.md](examples/README.md).
-
----
-
-## 🖼 Showcase
+Open any image for the full reference. The durian draft predates the evidence review. Its origin and cultivar claims lack original supporting material.
 
 <div align="center">
   <table>
     <tr>
       <td align="center" width="50%">
-        <a href="assets/showcase/musang-king-durian-main.jpg"><img src="assets/showcase/thumbs/musang-king-durian-main-thumb.jpg" alt="Complete portrait durian artwork, with no thumbnail crop" height="360"></a><br>
-        <strong>Premium Food Hero</strong>
+        <a href="assets/showcase/musang-king-durian-main.jpg"><img src="assets/showcase/thumbs/musang-king-durian-main-thumb.jpg" alt="Complete portrait durian artwork, with no thumbnail crop" width="202"></a><br>
+        <strong>Durian · draft for review</strong>
       </td>
       <td align="center" width="50%">
-        <a href="assets/showcase/figure-multi-angle.jpg"><img src="assets/showcase/thumbs/figure-multi-angle-thumb.jpg" alt="Multi-angle product view" width="360" height="360"></a><br>
+        <a href="assets/showcase/figure-multi-angle.jpg"><img src="assets/showcase/thumbs/figure-multi-angle-thumb.jpg" alt="Multi-angle product view" width="360"></a><br>
         <strong>Multi-angle Product View</strong>
       </td>
     </tr>
     <tr>
       <td align="center" width="50%">
-        <a href="assets/showcase/figure-desktop-scene.jpg"><img src="assets/showcase/thumbs/figure-desktop-scene-thumb.jpg" alt="Lifestyle detail module" width="360" height="360"></a><br>
+        <a href="assets/showcase/figure-desktop-scene.jpg"><img src="assets/showcase/thumbs/figure-desktop-scene-thumb.jpg" alt="Lifestyle detail module" width="360"></a><br>
         <strong>Lifestyle Detail Module</strong>
       </td>
       <td align="center" width="50%">
-        <a href="assets/showcase/lumina-pendant-lamp.jpg"><img src="assets/showcase/thumbs/lumina-pendant-lamp-thumb.jpg" alt="Material and lighting" width="360" height="360"></a><br>
+        <a href="assets/showcase/lumina-pendant-lamp.jpg"><img src="assets/showcase/thumbs/lumina-pendant-lamp-thumb.jpg" alt="Material and lighting" width="360"></a><br>
         <strong>Material & Lighting</strong>
       </td>
     </tr>
   </table>
 </div>
 
-> Showcase images demonstrate output formats only. They are not legal opinions, platform approval guarantees, or proof of commercial claims.
+## Safety
 
-Each asset is at most 500KB; the durian thumbnail preserves the complete portrait. Historical Git blobs remain in history. Use a shallow clone or current-source archive for a smaller download.
+Mainland China image copy and revisions use the [advertising checklist](references/compliance-rules.md#10-国内主图详情图文案执行). Preserve required citations, terms and notices. Never invent sales, reviews, claims, comparisons, prices or approvals. Withhold regulated promotions when statutory approval is missing.
 
----
-
-## 🛡 Safety
-
-This Skill does not:
-
-- Fabricate tests, certificates, patents, approvals, sales, reviews, rankings, or testimonials.
-- Present “Needs proof” claims as facts.
-- Preserve unsupported medical/health claims by hiding behind a disclaimer.
-- Treat historical platform knowledge as guaranteed current policy.
-- Change product packaging, logo, specifications, or structure for visual convenience.
-
-See [references/compliance-rules.md](references/compliance-rules.md).
-
-All mainland China main-image/PDP copy, including isolated edits, loads the [China copy rules](references/compliance-rules.md#10-国内主图详情图文案执行). They address category restrictions, rankings, readable conditions and statutory ad approval using the Advertising Law, internet advertising rules and absolute-language/citation guidance. Potential exceptions stay outside final copy for human review; human approval cannot legalize prohibited claims. Separate final text from risk notes, without promising legal certification or platform approval. [Official sources and verification scope](references/source-notes.md).
-
----
-
-## 🗂 Repository Structure
-
-```text
-SKILL.md                          # Canonical runtime entrypoint
-SKILL.en.md                       # Full English companion with section-alignment checks
-agents/openai.yaml                # ChatGPT UI metadata
-references/compliance-rules.md    # Evidence & compliance framework
-references/platform-playbooks.md  # Multi-platform visual strategy
-references/output-contracts.md    # Handoff / audit / localization templates
-references/copy-quality-rules.md  # Copy-quality rules with examples
-references/category-notes.md      # Category notes (currently jewelry)
-references/source-notes.md        # Official sources, scope and access limits
-examples/README.md                # Example requests and expected behavior
-examples/durian-worked-example.md # Traced teaching example
-scripts/count-copy.py             # Count final copy strings
-scripts/scan-final-copy.py        # Flag placeholders and internal notes
-assets/showcase/                  # Showcase assets
-assets/showcase-output.svg        # Structured-output overview
-tools/verify-skill.py             # Pre-release checks
-tools/evaluate-prompts.py         # Evaluate saved agent responses
-tools/package-skill.py            # Minimal upload ZIP
-test-prompts.json                 # 31 scenarios with lexical expectations
-.github/workflows/verify.yml      # GitHub Actions
-CHANGELOG.md                      # Released / unreleased changes
-```
-
-## ✅ Verification
-
-```bash
-python tools/verify-skill.py
-python -m unittest discover -s tests -v
-```
-
-Actions runs offline verification, regression tests and minimal packaging. The badge reports the actual workflow state after it is pushed; local success is separate from remote CI.
-
-Evaluate saved real outputs with `python tools/evaluate-prompts.py --responses responses.json`. `must_include` applies to the full response; `must_not_include` and optional `must_include_final` apply to the separate publishable `final_copy` excerpt. Analysis may quote risky phrases, but cannot alone satisfy required visible conditions. [Format and limits](examples/README.md#自动检查实际输出). Lexical checks do not establish semantic/legal correctness or visual acceptance.
-
-The repository already has a [v3.0.0 Release](https://github.com/feichanggege/ecommerce-visual-copywriting-skill/releases/tag/v3.0.0). This update stays under Unreleased in [CHANGELOG.md](CHANGELOG.md).
+Check actual artwork separately for text, packaging fidelity and mobile legibility. This skill does not provide final legal advice, guarantee approval or publish listings.
 
 ## Installation options
+
+<details>
+<summary>Codex, Claude Code, plugin marketplace and Claude.ai</summary>
 
 For a smaller checkout use `git clone --depth 1 https://github.com/feichanggege/ecommerce-visual-copywriting-skill.git`.
 
@@ -309,12 +146,18 @@ python tools/package-skill.py --output dist/ecommerce-visual-copywriting.zip
 
 It contains one `ecommerce-visual-copywriting/` folder with the runtime files, examples, copy counter and license, excluding Git history, tests and showcase originals. Upload/enable it under **Customize → Skills → Create/Upload a skill** when your account/organization allows Skills and code execution. [Official upload guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
-## License
+</details>
 
-[MIT](LICENSE)
+## Verification and contributions
 
-<div align="center">
+[![Verify](https://github.com/feichanggege/ecommerce-visual-copywriting-skill/actions/workflows/verify.yml/badge.svg)](https://github.com/feichanggege/ecommerce-visual-copywriting-skill/actions/workflows/verify.yml)
+[![skills.sh](https://skills.sh/b/feichanggege/ecommerce-visual-copywriting-skill)](https://skills.sh/feichanggege/ecommerce-visual-copywriting-skill)
 
-**Identify the product first. Then explain the reasons to buy.**
+```bash
+python tools/verify-skill.py
+python -m unittest discover -s tests -v
+```
 
-</div>
+[34 scenarios](test-prompts.json) · [Transcript format](examples/README.md#自动检查实际输出) · [Contributing](CONTRIBUTING.md) · [Workflow](.github/workflows/verify.yml) · [Changelog](CHANGELOG.md) · [MIT](LICENSE)
+
+The [v3.0.0 release](https://github.com/feichanggege/ecommerce-visual-copywriting-skill/releases/tag/v3.0.0) predates the unreleased changes on this branch.

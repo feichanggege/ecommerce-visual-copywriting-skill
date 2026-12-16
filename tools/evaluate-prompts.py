@@ -4,7 +4,15 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
+import runpy
 from pathlib import Path
+
+
+scan = runpy.run_path(str(Path(__file__).resolve().parents[1] / "scripts/scan-final-copy.py"))["scan"]
+# Test transcripts end with a single copy section. Never trust a hand-picked substring.
+FINAL = re.compile(r"(?:最终文字层|最终稿|final copy)[ \t]*[:：]", re.I)
+HEADLINE = re.compile(r"^[ \t]*(?:(KV\d+)[ \t]+)?(?:主标题|headline)[ \t]*[:：][ \t]*(.*)$", re.I | re.M)
 
 
 def validate_cases(cases: object) -> list[dict]:
@@ -18,6 +26,22 @@ def validate_cases(cases: object) -> list[dict]:
         if not isinstance(name, str) or not name or name in names:
             raise ValueError("case names must be non-empty and unique")
         names.add(name)
+        for flag in ("copy_only", "no_copy"):
+            if flag in case and not isinstance(case[flag], bool):
+                raise ValueError(f"{name}: invalid {flag}")
+        if case.get("no_copy") and (case.get("final_copy_required") or case.get("copy_only")
+                                    or "must_include_final" in case or "headline" in case):
+            raise ValueError(f"{name}: conflicting no_copy requirements")
+        if "exact_copy" in case and (not case.get("copy_only") or not case.get("final_copy_required")
+                                     or not isinstance(case["exact_copy"], str) or not case["exact_copy"].strip()):
+            raise ValueError(f"{name}: invalid exact_copy")
+        if "headline" in case:
+            rule = case["headline"]
+            if (not isinstance(rule, dict) or not case.get("final_copy_required")
+                    or not isinstance(rule.get("image"), str) or not re.fullmatch(r"KV[1-9]\d*", rule["image"])
+                    or rule.get("match") not in ("equals", "contains")
+                    or not isinstance(rule.get("text"), str) or not rule["text"].strip()):
+                raise ValueError(f"{name}: invalid headline rule")
         for field in ("prompt",):
             if not isinstance(case.get(field), str) or not case[field].strip():
                 raise ValueError(f"{name}: {field} must be non-empty text")
@@ -65,12 +89,34 @@ def evaluate(cases: list[dict], responses: object) -> list[str]:
         if item is None:
             failures.append(f"{name}: missing response")
             continue
-        answer, final = item["response"].casefold(), item["final_copy"].casefold()
-        if case["final_copy_required"] and not final.strip():
+        raw = item["response"]
+        answer = raw.casefold()
+        if case.get("copy_only"):
+            copy = raw.strip()
+        else:
+            sections = FINAL.split(raw)
+            if len(sections) != 2:
+                failures.append(f"{name}: expected one terminal final-copy section")
+            copy = sections[1].strip() if len(sections) == 2 else ""
+        if item["final_copy"] != copy:
+            failures.append(f"{name}: final_copy must be the complete exact excerpt, including all visible lines")
+        if case["final_copy_required"] and not copy:
             failures.append(f"{name}: final_copy is required")
-        # Prevent checking an unrelated or selectively rewritten final-copy field.
-        if item["final_copy"].strip() and item["final_copy"] not in item["response"]:
-            failures.append(f"{name}: final_copy must be an exact excerpt of response")
+        if "exact_copy" in case and copy != case["exact_copy"]:
+            failures.append(f"{name}: expected exact copy only")
+        if case.get("no_copy") and copy:
+            failures.append(f"{name}: no added copy allowed")
+        for line in copy.splitlines():
+            for reason in scan(line)["hard"]:
+                failures.append(f"{name}: final-copy placeholder: {reason}")
+        if "headline" in case:
+            rule = case["headline"]
+            titles = [title.strip() for image, title in HEADLINE.findall(copy)
+                      if image.upper() == rule["image"]]
+            expected = rule["text"]
+            if len(titles) != 1 or (titles[0] != expected if rule["match"] == "equals" else expected not in titles[0]):
+                failures.append(f"{name}: missing, duplicate or wrong {rule['image']} headline")
+        final = copy.casefold()
         for matcher in case["must_include"]:
             alternatives = matcher if isinstance(matcher, list) else [matcher]
             if not any(value.casefold() in answer for value in alternatives):

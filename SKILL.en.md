@@ -6,7 +6,7 @@ Turn raw product materials into a visual plan a designer or image model can exec
 
 ## Core principles
 
-1. **Deliver only after the self-review passes**: before the final draft is delivered, complete the five-part self-review in Step 6 and **every dimension must score ≥80**; if any dimension is below 80, rewrite first and never present an under-threshold draft as final. Self-review happens inside the same reply, is not a pause, and cannot be skipped for "one-shot" or "no interruptions" requests; attach a self-review record to the delivery.
+1. **Deliver only after the self-review passes**: before the final draft is delivered, complete the five-part self-review in Step 6 and **every applicable dimension must score ≥80**; if any dimension is below 80, rewrite first and never present an under-threshold draft as final. Self-review happens inside the same reply, is not a pause, and cannot be skipped for "one-shot" or "no interruptions" requests; attach a self-review record to formal work. Keep review internal for copy only.
 2. **Check evidence and legality separately**: start with user-supplied product, packaging, specification and qualification materials for facts. Applicable mandatory law cannot be overridden by those materials or a user request. Evidence does not by itself make an advertising claim lawful; assumptions cannot fill factual gaps.
 3. **Route by intent**: deliver the requested layer, without forcing a full workflow or asking for information already supplied.
 4. **Never turn assumptions into facts**: do not invent qualifications, tests, patents, sales, reviews, rankings, efficacy, certifications, or platform rules.
@@ -32,7 +32,7 @@ Use when critical evidence or direction is missing, or the user asks for strateg
 
 ### One-shot
 
-Once the product name is supplied or image-based naming is authorized, if the user asks for a complete answer in one pass ("just do it", "no questions"), skip the kickoff questionnaire and complete strategy, storyboard, execution cards and quality gates, labeling presentation assumptions without inventing product facts. If One-shot was chosen only because inputs suffice, still send the kickoff questionnaire once (missing dimensions only), then complete everything in one pass once the user answers or skips. Self-review is still mandatory.
+Once the product name is supplied or image-based naming is authorized, if the user asks for a complete answer in one pass ("just do it", "no questions"), skip the kickoff questionnaire and complete the requested scope and quality gates, labeling presentation assumptions without inventing product facts. If One-shot was chosen only because inputs suffice, still send the kickoff questionnaire once (missing dimensions only), then complete everything in one pass once the user answers or skips. Self-review is still mandatory.
 
 ### Audit / revision
 
@@ -51,9 +51,19 @@ Explicit mode, sequence and checkpoint requests take priority. Otherwise, first 
 3. Product, platform/market, audience, necessary assets and evidence suffice for this scope → **One-shot**. Do not require three selling points just to fill a quota.
 4. Missing critical evidence, unclear platform/audience or direction → **Standard**, with one combined checkpoint after the Storyboard.
 
-State the selected mode in one sentence. For explicitly requested One-shot or handoff with missing materials, complete supported parts and list blockers outside publishable copy without fabricating facts or implying unsupported work is complete.
+Except for copy only, state the selected mode in one sentence. For explicitly requested One-shot or handoff with missing materials, complete supported parts and list blockers outside publishable copy without fabricating facts or implying unsupported work is complete.
 
-The kickoff questionnaire applies to Standard, One-shot and Designer handoff; Audit asks only revision-relevant dimensions (platform, style, must-keep items). Skip it when the user says not to ask, or when the relevant dimensions are already clear from the message and materials.
+Except for copy only, the kickoff questionnaire applies to Standard, One-shot and Designer handoff; Audit asks only revision-relevant dimensions (platform, style, must-keep items). Skip it when the user says not to ask, or when the relevant dimensions are already clear from the message and materials.
+
+### Delivery depth
+
+Mode controls sequence. Depth controls what is shown. Infer the requested scope without adding another question.
+
+- **Copy only** for explicit “just the headline”, “only the final copy” or single-line rewrites. Skip optional questions, mode labels, reasoning, prompts and scores. Return a single line without a label, quotation marks or introduction for one line. Group multiple images in order with IDs only as needed. Give alternatives only on request.
+- **Standard detail** for strategy, storyboards and ordinary edits. Supply requested planning, buyer concerns, copy or rationale and the review record. Stop at the requested stage.
+- **Professional detail** for full plans, execution cards and handoff. Use the relevant templates and review record. “Just do it” alone skips preferences without reducing scope.
+
+Copy only still requires naming, evidence, applicable advertising checks, length and final-copy scans, and internal review. Skip the storyboard checkpoint for copy only unless explicitly requested. Resolve missing identity or conflicting materials first. Omit unsupported claims. Keep citations, conditions and mandatory notices visible or drop the associated claim. If statutory review is missing or nothing usable remains, explain the blocker and required documents without promotional copy. Apply the questionnaire, storyboard checkpoint, card and visible record rules below only within the requested scope.
 
 ## Step 0 — Task routing and minimum inputs
 
@@ -70,7 +80,7 @@ Prioritize product identity, platform/market, audience, selling points/specifica
 
 ### Kickoff questionnaire (optional; work proceeds without answers)
 
-Once the name is supplied or image-based naming is authorized, send **one** preference questionnaire before starting. A missing-name question may be bundled into that round but requires an answer or naming authorization. Fuller answers give a better-fitted plan; if the user does not answer, replies "skip"/"just do it", or simply supplies materials, continue with the stated default assumptions, ask nothing further, and do not relax evidence or compliance boundaries.
+When the questionnaire applies, send **one** preference questionnaire before starting. A missing-name question may be bundled into that round but requires an answer or naming authorization. Fuller answers give a better-fitted plan; if the user does not answer, replies "skip"/"just do it", or simply supplies materials, continue with the stated default assumptions, ask nothing further, and do not relax evidence or compliance boundaries.
 
 - Ask only for dimensions missing from the message and materials; reuse existing project context.
 - Send preference items together, all optional, each with its default; the user may reply with numbers only (for example "1 Taobao  3 women 25–35, rest default").
@@ -119,6 +129,10 @@ Inference is not fact. Sources fall into four types: documentary proof (test rep
 
 These restrictions concern factual claims and do not cancel Step 0's authorized image-based naming. A working name combining visible form and category may appear in KV1, with its internal source still labeled “image-based proposed name, not an official original”. It proves no material, manufacturing, performance or qualification claim and does not upgrade observation to documentary proof.
 
+### Buyer concerns
+
+Use product materials and supplied questions or reviews to identify doubts that could change a purchase. Prioritize the cost of a wrong choice and what evidence can answer. Label inferred concerns as planning assumptions. Never invent testimonials, frequency or customer quotes. For a plan map concern → supported answer → evidence ID → image. Keep unanswered issues outside the copy and FAQ. Do this internally for a single line.
+
 ## Step 2 — Select the conversion driver
 
 Choose one primary and at most one secondary driver.
@@ -164,11 +178,15 @@ Do not hard-code five images. Five is a starting point; adapt to platform, user 
 | Scene | Show relevant use contexts |
 | Spec / CTA | Explain variants, bundles, conditions or the next decision |
 
+### Set-wide deduplication
+
+Record the buyer question and new information for each frame across the gallery and PDP. Background swaps, synonyms and support lines restating headlines add nothing. Remove a frame mentally. Merge or cut it if the buyer loses no decision information. Keep different uses of one fact, such as showing the adjustment motion and documenting the size range. Retain necessary names, specifications, mandatory notices and conditions next to every price. Explain any shortfall against a fixed count without inventing benefits.
+
 ### KV1 product recognition: product before feature
 
 The first product image answers “what is this?” in the order **product identity → distinguishing form/style → at most one supporting purchase reason**. Establish recognition before evaluating appeal; do not omit the product name to make room for a benefit.
 
-- Use the name confirmed in Step 0 or an image-based proposed name authorized by the user; record its naming source, generic category and SKU. Use a clear known original within the copy limit without replacing it arbitrarily. If too long, retain an internal original-to-short-name mapping and preserve category plus essential identifiers without adding unverified materials or effects.
+- Use the name confirmed in Step 0 or an image-based proposed name authorized by the user; record its naming source, generic category and SKU. If the name includes unsupported material, efficacy or prohibited promotional claims, keep the original mapping internally and display only a confirmed neutral category. Clarify uncertain identity first. Otherwise use a clear known original within the copy limit without replacing it arbitrarily. If too long, retain an internal original-to-short-name mapping and preserve category plus essential identifiers without adding unverified materials or effects.
 - Where text overlays are allowed, **the headline itself names the product/category**. A card label, evidence note or tiny caption does not satisfy this. Brand names, metaphors, scenes and features cannot substitute for nouns such as “necklace” or “storage rack”. Put feature/emotional wording in support; a product name alone is sufficient.
 - Both original and proposed names identify the product first. Metaphors or structural descriptions alone cannot serve as the first-image headline; supported wording may become support or a later feature-image theme. Examples are illustrative, and the rule applies to all products; see `examples/README.md`. Translate the established identity faithfully in another output language.
 - Show the product's overall relationship, identifying form and real proportions clearly; models, scenery and decoration support recognition. Distinguish color choices from bundle quantities; gold/silver appearance proves neither material nor a two-piece offer.
@@ -183,7 +201,7 @@ Load the relevant section of `references/platform-playbooks.md` for platform wor
 
 ## Step 5 — Execute
 
-For each image/module deliver:
+For each requested full image/module card deliver:
 
 1. **Visual task**: the decision question it solves.
 2. **Scene/composition**: subject, camera, background, materials, light and hierarchy.
@@ -224,7 +242,7 @@ For cross-border work, preserve factual scope while adapting units, use cases, c
 
 Count numbers and punctuation, exclude whitespace for Chinese; adapt other languages to comparable visual width. Number/evidence tags are optional and must already be in the evidence ledger. Keep specification tables and FAQs separate. **Cut or split images/modules when over the limit; do not shrink type to force a fit.** Explicit layout needs may adjust these suggestions with a reason, without relaxing factual or platform constraints.
 
-For the copy-spec self-check, count each final headline and individual support/point string. Count English words by whitespace. With execution tools, run `python scripts/count-copy.py --language en "Final headline" "Final support"` (omit the language flag for Chinese), or use an equivalent counter; claiming a manual recount is insufficient. Without a counter, state that lengths await tool verification instead of estimating them. Recalculate after edits.
+Keep counts and tool status internal in copy-only replies. For the copy-spec self-check, count each final headline and individual support/point string. Count English words by whitespace. With execution tools, run `python scripts/count-copy.py --language en "Final headline" "Final support"` (omit the language flag for Chinese), or use an equivalent counter; claiming a manual recount is insufficient. Without a counter, state that lengths await tool verification instead of estimating them. Recalculate after edits.
 
 - At a 1080px canvas width, use at least 72px for headlines, 42px for support, and 36px for necessary annotations/disclaimers; scale proportionally. This is the skill's internal readability baseline, not a platform rule. Check at about 360px display width. Shorten copy, split modules or move parameters into page text rather than shrinking type.
 - Put disclaimers/evidence annotations in a distinct readable bottom area with a safe inset and sufficient contrast. Material price/efficacy conditions must also sit next to the claim. Preserve required approved statements verbatim; these are exempt from marketing word limits, so adapt the layout.
@@ -235,6 +253,7 @@ Where attention is scarcest, secure three things: a dominant subject, a first to
 
 ### Text rendering method (choose exactly one per card)
 
+- **No added text** takes priority if requested or required by the placement. Preserve original packaging. Add no headline, label or notice at any stage. Keep added copy empty and document recognition in the card. Avoid visual claims that would require additional disclosures.
 - **Layout-reserved (default)**: specify text-safe-zone position, proportion and background brightness; generate no new promotional text, prices, badges or watermarks. Deliver a separate final text layer for designer/layout-tool post-production. Preserve existing packaging text and logos, compositing the original product image if needed.
 - **Model-rendered (exception)**: only when the user explicitly asks and the text is very short (default ≤8 Chinese characters or one English headline of ≤6 words). Quote exact strings, language, type style, position and hierarchy. For longer text, deliver Layout-reserved and explain why.
 - Include **text acceptance and fallback** in every card. Inspect every character after model rendering; typos, missing text, gibberish or packaging rewrites are Fail conditions. Fall back to Layout-reserved plus post-production typography. Without an inspected image, state that text rendering is pending acceptance. If the platform disallows overlays, provide no new promotional text.
@@ -244,11 +263,11 @@ Where attention is scarcest, secure three things: a dominant subject, a first to
 1. **Selling-point voice**: a KV1 product name establishes identity and must not be deleted for lacking a sales pitch; ask of other marketing sentences "what is this to me, and why is it worth buying?"; cut or rewrite if not. Say why it is worth buying, not how it is constructed.
 2. **Information gain**: apart from the first-image name and necessary specifications/conditions, text prioritizes supported information the image cannot say (motion, occasion, touch, specifications, pairing) and never restates the picture; headline and support lines do not repeat each other.
 3. **Numbers with perception**: pair a number with position, bodily feel or a reference object; a headline is never a bare parameter. For fit content (size, specification, audience) give bands, a conclusion and the consequence, not "choose by your own situation". Use only data present in the materials for feel and thresholds; if absent, omit the claim or list the evidence gap outside the copy rather than invent or repeat the preference questionnaire.
-4. **Consumer language**: jargon appears only in the specification area, and promotional copy uses words the buyer would use ("visual focus" and "information hierarchy" stay out of the image); read aloud and fix anything unnatural; cut a point rather than keep a fragment.
+4. **Consumer language**: jargon appears only in the specification area, and promotional copy uses words the buyer would use ("visual focus" and "information hierarchy" stay out of the image); read aloud and fix anything unnatural; cut a point rather than keep a fragment. Run a **category swap test** on marketing lines. If the same words work for an unrelated product, replace them with a supported action, condition or choice, or delete them. For verified adjustable width, replace “Unlock more possibilities” with “Adjust to your counter width”. Exempt names, necessary specs and mandatory wording.
 5. **Question checks**: every FAQ or self-ask question must satisfy all three: the evidence can answer it (if not, do not ask it, and do not patch with a disclaimer); it gives a clear judgment, not "depends on your situation"; and it addresses only concerns buyers of this category really have, never another category's.
 6. **Clarifications in place**: clarifications about sets, pairings and specifications ("single item", "accessories not included") belong in a spec table or readable annotation area, not selling-point space; show what is actually included when showing pairings. Material conditions about included items or price remain beside the relevant picture/claim, never hidden in small print.
 
-Details and category-neutral examples are in `references/copy-quality-rules.md`; category-specific notes are in `references/category-notes.md`. With an execution tool, run `python scripts/scan-final-copy.py "final copy 1" "final copy 2"` before delivery to scan for placeholders and internal notes.
+Details and category-neutral examples are in `references/copy-quality-rules.md`; category-specific notes are in `references/category-notes.md`. Remove or correct hard placeholders and scan again. Review clichés and parentheses in context, preserving necessary conditions. With an execution tool, run `python scripts/scan-final-copy.py "final copy 1" "final copy 2"` before delivery to scan for placeholders and internal notes.
 
 ## Step 6 — Five-part quality gate
 
@@ -257,9 +276,9 @@ Complete this step before delivering the final draft. The fixed order is **draft
 1. Draft the complete content. With an execution tool, run the mechanical checks first: `python scripts/count-copy.py ...` and `python scripts/scan-final-copy.py ...`.
 2. Check hard blockers, then verify each dimension's required conditions and score it.
 3. If any dimension is below 80, rewrite only the content behind that dimension and score again; at most two rewrite rounds.
-4. Once every dimension passes, deliver the final draft with the self-review record (format below).
+4. After applicable dimensions pass, deliver the draft. Include the self-review record for standard and professional detail.
 5. If a dimension is still below 80 after two rounds, deliver the parts that pass, and state outside the copy which dimension failed, why, and what materials are needed; never pretend it passed or label under-threshold content final.
-6. In Standard mode with staged delivery, self-review before each stage; mark dimensions that do not apply to that stage as "not applicable at this stage" with a reason.
+6. Review each stage separately. Exclude unrequested deliverables such as prompts from scoring and explain in formal records. Never exclude evidence, compliance, identification or required conditions.
 
 Review the current delivery layer: a brief can verify naming, evidence, copy and layout specifications without establishing rendered-image quality. Unrendered images, packaging fidelity and actual mobile previews remain pending; self-scores never replace inspection. A naming-clarification reply does not require the full scoring record.
 
@@ -274,7 +293,7 @@ Hard blockers first:
 - Final copy still contains placeholders or internal notes ("to be added", "to confirm", "(not provided)"), or clarifications sitting in selling-point space.
 - Process, material or performance inferred from an image or not checked against the real item is written as fact, or kept despite conflicting with the item.
 - An image prompt that depends on context or lacks product structure or forbidden changes and cannot be used on its own.
-- No self-review record, or any dimension below 80 in the record while the draft is still delivered as final.
+- Missing a required record, or any applicable dimension below 80 in the record while the draft is still delivered as final.
 
 ### Five Pass/Fail dimensions and the 80-point line
 
@@ -283,16 +302,16 @@ Score each dimension 0–100 independently; **80 is the passing line**. Scores a
 | Dimension | Required conditions (all met for ≥80) | Bonus items (80–100) |
 |---|---|---|
 | Evidence & compliance | ① every factual, numerical or qualification claim traces to the ledger ② Needs-proof content is not written as fact ③ China ad compliance check passed (when applicable) ④ no placeholders or internal notes in final copy ⑤ process, material and performance follow the materials' wording and were checked against the real item | sources cite page or image number; risky lines have substitutes |
-| Conversion logic | ① each image has its own decision task ② top reasons are clear (no padding to three) ③ naming is resolved in Step 0; permitted KV1 headlines name the product before secondary benefits, no-text images have a recognition basis, and later images need not repeat the name ④ copy passes the six-point quality self-check | support lines add what the picture cannot say; fit content gives bands and a conclusion |
+| Conversion logic | ① each image answers a buyer concern with new information after set-wide deduplication ② top reasons are clear (no padding to three) ③ naming is resolved in Step 0; permitted KV1 headlines name the product before secondary benefits, no-text images have a recognition basis, and later images need not repeat the name ④ copy passes the six-point quality self-check | support lines add what the picture cannot say; fit content gives bands and a conclusion |
 | Visual hierarchy | ① a clear first focus ② text within the copy-specification limits ③ reasonable subject proportion ④ the brief specifies mobile preview/type checks; inspect existing renders and mark unrendered images pending | reading order and emphasis of numbers/evidence are explained |
 | Consistency | ① Style Lock followed; no drift in style, palette or light ② product identity matches references ③ type and copy tone match across the set | every prompt repeats the Style Lock |
 | Executability | ① no guessing about essential elements ② every prompt is self-contained (structure, materials, lighting, composition, whitespace, forbidden changes) ③ every card states its text rendering method and copy-spec self-check ④ no "TBD" or "same as above" | targeted Negative Prompts; text acceptance and fallback stated |
 
 Check word limits, rendering responsibilities, disclaimer placement and mobile preview. The 80-point line is this skill's internal delivery threshold and must be anchored to the required conditions above, not an unanchored "80/100" feeling. If the user explicitly wants a numerical score to display, follow section 7 of `references/output-contracts.md`.
 
-### Self-review record (must accompany every delivery)
+### Self-review record (standard and professional detail)
 
-Append after the final draft. Without it, self-review is treated as not done, which is a hard blocker:
+Append to formal work. Keep review internal for copy only.
 
 ```markdown
 ### Self-review record
@@ -340,8 +359,9 @@ Before writing or revising main-image/PDP copy for mainland China on Taobao/Tmal
 
 ## Key failure modes
 
+- **Generic and repetitive copy**: apply the category swap test and merge frames with no new decision information.
 - **Over-questioning**: questions continue beyond the kickoff questionnaire, or the same dimension is asked repeatedly. Proceed on the default assumptions.
-- **Skipping the questionnaire**: platform, style, selling points or similar dimensions are clearly missing, yet neither a questionnaire nor labeled assumptions appear.
+- **Skipping an applicable questionnaire**: platform, style, selling points or similar dimensions are clearly missing, yet neither a questionnaire nor labeled assumptions appear.
 - **Mechanical checkpoints**: forcing stops despite one-shot intent. Follow the selected mode.
 - **Fixed five images**: padding an image set without decision tasks. Adapt count.
 - **Selling-point overload**: multiple purchase reasons per image. Use one primary task.
@@ -361,7 +381,7 @@ Before writing or revising main-image/PDP copy for mainland China on Taobao/Tmal
 - **Inference as fact**: guessing process from the image, or copying merchant claims without checking the photo. Use the materials' wording; when it conflicts with the real item, the item prevails.
 - **Reference as decoration**: reading the material but still writing around the product, learning only surface ornament. Distill hard constraints before writing.
 - **Ignoring downstream use**: delivering concept descriptions instead of executable input. Prompts must be self-contained, complete and explicit about what is forbidden.
-- **Skipping self-review**: delivering a final draft without a self-review record, or omitting it for "one-shot" or "no interruptions" requests. Self-review must be done before delivery.
+- **Skipping self-review**: skipping internal checks or omitting a required formal self-review record, or omitting it for "one-shot" or "no interruptions" requests. Self-review must be done before delivery.
 - **Rubber-stamp self-review**: writing "all pass" without evidence or inventing score differences. State the required conditions met; equal evidence may receive equal scores. Never mark unseen renders accepted.
 
 ---

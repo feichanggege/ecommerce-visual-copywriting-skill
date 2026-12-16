@@ -26,11 +26,12 @@ REQUIRED_FILES = [
     "tools/evaluate-prompts.py", "tools/package-skill.py", "scripts/count-copy.py", "tests/test_validation.py",
 ]
 CHECKS = {
-    "SKILL.md": ["证据账本", "一次性交付模式", "Reference Fidelity", "Negative Prompt",
+    "SKILL.md": ["交付深度", "简洁版", "买家顾虑分析", "整套去重", "换品类测试", "证据账本", "一次性交付模式", "Reference Fidelity", "Negative Prompt",
                  "价格/组合/促销", "模式默认值", "图内文案规格", "文字渲染方式", "文案规格自检",
                  "文案超载", "后期", "references/output-contracts.md", "五维 Pass/Fail", "广告法执行规则", "国内广告合规自检",
                  "开工问卷", "列表页、首屏与封面", "问答三关", "自审记录", "80 分", "自审过线才交付", "文案质量自检", "自包含", "references/copy-quality-rules.md", "references/category-notes.md", "KV1识别自检", "开始前确认商品名称", "据图拟名"],
-    "SKILL.en.md": ["Evidence ledger", "One-shot", "Reference Fidelity",
+    "SKILL.en.md": ["Delivery depth", "Copy only", "Buyer concerns", "Set-wide deduplication",
+                    "category swap test", "Evidence ledger", "One-shot", "Reference Fidelity",
                     "Negative Constraints", "Price / bundle / promotion", "Default mode", "Copy specifications",
                     "Text rendering method", "Copy-spec self-check", "Copy overload", "post-production", "Pass/Fail", "Mainland China main-image", "China advertising compliance check",
                     "Kickoff questionnaire", "Listing pages, first screens and covers", "Question checks", "Self-review record", "80-point", "Deliver only after the self-review passes", "Copy quality self-check", "self-contained", "references/copy-quality-rules.md", "references/category-notes.md", "KV1 recognition check", "Confirm the product name at the start", "image-based proposed name"],
@@ -70,6 +71,7 @@ EXPECTED_CASES = {
     "kv1_original_skirt_necklace", "kv1_original_tassel_necklace", "kv1_no_added_text",
     "kv2_feature_headline", "kv1_rack_recognition",
     "name_missing_at_start", "authorized_visual_naming",
+    "copy_only_kv1", "concrete_copy_rewrite", "buyer_questions_dedup",
     "kickoff_questionnaire", "kickoff_skip", "self_review_gate", "unproven_claim_not_placeholder",
 }
 SECRET_PATTERNS = [
@@ -161,7 +163,17 @@ def check_assets(root: Path, docs: str) -> None:
     twidth, theight = jpeg_size(thumb)
     if abs(width / height - twidth / theight) > 0.002:
         raise ValueError("durian thumbnail must preserve the complete source aspect ratio")
-    ElementTree.parse(root / "assets/showcase-output.svg")
+    svg = ElementTree.parse(root / "assets/showcase-output.svg")
+    nodes = list(svg.iterfind(".//{*}text"))
+    labels = {node.get("id"): node.text.strip() for node in nodes if node.get("id") and node.text}
+    if not nodes or any(not "".join(node.itertext()).strip() for node in nodes):
+        raise ValueError("showcase SVG contains empty text")
+    examples = (root / "examples/README.md").read_text(encoding="utf-8")
+    for role in ("before", "after"):
+        if not labels.get(role) or labels[role] not in examples:
+            raise ValueError(f"showcase {role} headline missing from examples")
+    if labels["before"] == labels["after"]:
+        raise ValueError("showcase must demonstrate a headline change")
 
 
 def check_plugin(root: Path) -> None:

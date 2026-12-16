@@ -4,15 +4,22 @@
 
 ### Changed
 
+- Lead the bilingual README with a headline revision based on the supplied product name. Keep the durian artwork as a clearly labeled example for review.
+- Separate delivery depth from workflow mode. Copy-only requests keep applicable checks internal. Include buyer concerns, per-frame information gain, set-wide deduplication and a category swap test in planning and review.
+- Treat no-added-text placements as a distinct option. Preserve real packaging and keep the added text layer empty.
+
 - Stop instructing the model to keep placeholders for unproven claims: Needs-proof items are rewritten neutrally or deleted and listed in a pending-confirmation list outside the copy.
 - Evidence ledger gains source types (documentary proof, supplier claim, visual observation, guesswork); only proof and cross-checked supplier claims enter finished copy, and specification areas hold Verified data only.
 - Add listing/first-screen/cover rules, a five-step decision order, a three-part check for FAQ questions and an explicit list of content the image model must not generate; drop the annotation column from the kickoff questionnaire table.
 - Make KV1 identify the product before secondary features: use a clear confirmed original name in the headline, retain original-to-short-name mappings where needed, and check recognition without support copy. Preserve no-added-text placements and allow later images to lead with features.
 - Synchronize Chinese/English guidance, output contracts, platform playbooks and README examples; keep the universal naming rule in the runtime and retain only as examples the confirmed names “飘带裙摆项链” and “飘带流苏长项链” without inferred renaming or material/bundle claims.
-- Restore the 80-point self-review as an anchored gate: five dimensions scored 0–100 against required conditions, any dimension below 80 rewritten (max two rounds) before delivery, and a self-review record attached to every delivery. Missing record or an under-80 final draft is a hard blocker. Self-review is stated as the first core principle and is not a pause in one-shot mode.
+- Restore the 80-point self-review as an anchored gate: five dimensions scored 0–100 against required conditions, any dimension below 80 rewritten (max two rounds) before delivery, and a visible record for formal plans and audits. Missing a required record or an under-80 final draft is a hard blocker. Self-review is stated as the first core principle and is not a pause in one-shot mode.
 - Replace the Chinese and English README workflow diagrams with step/action/output tables. Align the summaries and deliverable lists with the current routing, evidence, text-rendering and acceptance rules.
 
 ### Fixed
+
+- Validate all visible text in the terminal copy section, with image-specific headline checks. Recollect older ambiguous transcripts using the format in examples/README.md. Copy-only cases check the entire response.
+- Catch blank specs and Chinese fill-in instructions without blocking XXXL sizes. Add regression tests and three scenarios for concise delivery, specific wording and duplicate frames.
 
 - Make release text checks case-insensitive; cover bilingual section drift, broken local links, oversized/unreferenced showcase assets, prompt schemas and packaging.
 - Replace the obsolete v1 overview and archive its internal polishing report.

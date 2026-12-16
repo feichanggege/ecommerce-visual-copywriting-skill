@@ -28,7 +28,7 @@ python tools/package-skill.py --output dist/ecommerce-visual-copywriting.zip
 
 If Claude Code is installed, also run `claude plugin validate .` after plugin metadata changes.
 
-For behavior changes, run representative requests with the revised skill. Save the full response plus a separate `final_copy` field containing only publishable copy, then evaluate:
+For behavior changes, run representative requests with the revised skill. Use the [test transcript format](examples/README.md#自动检查实际输出). Preserve the full response and the exact complete final layer. For copy-only cases the entire response is checked. Then run the evaluator.
 
 ```text
 python tools/evaluate-prompts.py --responses path/to/responses.json

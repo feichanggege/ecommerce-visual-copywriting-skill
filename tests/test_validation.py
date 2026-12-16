@@ -56,7 +56,7 @@ class ValidationRegression(unittest.TestCase):
     def test_analysis_may_quote_risky_phrase_but_final_copy_may_not(self):
         response = {"name": "food", "response": "Evidence ledger: 不使用乌发。最终稿：黑芝麻食品", "final_copy": "黑芝麻食品"}
         self.assertEqual(evaluator.evaluate([self.case], [response]), [])
-        response["final_copy"] = "乌发"
+        response.update(response="证据账本。最终稿：乌发", final_copy="乌发")
         failures = evaluator.evaluate([self.case], [response])
         self.assertTrue(any("forbidden final-copy phrase" in item for item in failures))
 
@@ -95,6 +95,68 @@ class ValidationRegression(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "invalid must_not_include"):
             evaluator.validate_cases([broken])
 
+    def test_partial_or_missing_excerpt_cannot_hide_violations(self):
+        case = dict(self.case, final_copy_required=False)
+        for final in ["黑芝麻食品", ""]:
+            response = {"name": "food", "response": "证据账本\n最终文字层：黑芝麻食品\n要点：乌发", "final_copy": final}
+            errors = evaluator.evaluate([case], [response])
+            self.assertTrue(any("forbidden final-copy" in error for error in errors))
+        for text in ["证据账本 乌发", "证据账本\n最终稿：乌发\n最终文字层："]:
+            self.assertTrue(evaluator.evaluate([case], [dict(response, response=text, final_copy="")]))
+        self.assertFalse(evaluator.evaluate([case], [dict(response, response="证据账本：不采用乌发\n最终文字层：", final_copy="")]))
+
+    def test_title_must_be_in_the_right_field_on_the_right_image(self):
+        cases = json.loads((ROOT / "test-prompts.json").read_text(encoding="utf-8"))
+        case = next(c for c in cases if c["name"] == "kv1_original_skirt_necklace")
+        for copy, ok in [("KV1 主标题：飘带裙摆项链", True),
+                         ("主标题：波浪贴着锁骨\n副文案：飘带裙摆项链", False),
+                         ("KV2 主标题：飘带裙摆项链", False),
+                         ("KV1 主标题：波浪贴着锁骨\nKV1 主标题：飘带裙摆项链", False)]:
+            item = dict(name=case["name"], response="KV1识别自检 自审记录\n最终文字层：\n" + copy, final_copy=copy)
+            self.assertEqual(not evaluator.evaluate([case], [item]), ok, copy)
+
+    def test_copy_only_uses_entire_response_and_no_text_is_enforced(self):
+        case = dict(self.case, copy_only=True, must_include=["黑芝麻"])
+        item = dict(name="food", response="黑芝麻食品", final_copy="黑芝麻食品")
+        self.assertFalse(evaluator.evaluate([case], [item]))
+        for tail in ["\n乌发", "\n价格：待提供"]:
+            text = item["response"] + tail
+            self.assertTrue(evaluator.evaluate([case], [dict(item, response=text, final_copy=text)]))
+        case = dict(self.case, final_copy_required=False, no_copy=True)
+        self.assertTrue(evaluator.evaluate([case], [dict(item, response="证据账本\n最终文字层：黑芝麻食品")]))
+
+    def test_scan_avoids_size_false_positives_and_finds_blank_specs(self):
+        for text in ["价格：未提供", "额定功率：待提供", "【填入规格】", "重量：__克", "XXX元", "待填写", "【请填写售价】"]:
+            self.assertTrue(scan_copy(text)["hard"], text)
+        for text in ["适配XXXL码", "XXXXL", "2XL", "未提供发票时请联系售后", "第一步按压底座"]:
+            self.assertFalse(scan_copy(text)["hard"], text)
+        self.assertTrue(scan_copy("高级感拉满")["soft"])
+
+    def test_evaluator_rejects_wrong_shapes_and_extra_copy(self):
+        with self.assertRaisesRegex(ValueError, "headline"):
+            evaluator.validate_cases([dict(self.case, headline={"image": "KV1"})])
+        with self.assertRaisesRegex(ValueError, "no_copy"):
+            evaluator.validate_cases([dict(self.case, no_copy=True)])
+        case = dict(self.case, must_include=["收纳架"], copy_only=True, exact_copy="收纳架")
+        for text in ["收纳架", "标题：收纳架", "收纳架\n评分 90"]:
+            errors = evaluator.evaluate([case], [dict(name="food", response=text, final_copy=text)])
+            self.assertEqual(not errors, text == "收纳架")
+
+    def test_documented_responses_match_checked_format(self):
+        doc = (ROOT / "examples/README.md").read_text(encoding="utf-8")
+        responses = json.loads(doc.split("```json\n")[1].split("```")[0])
+        cases = json.loads((ROOT / "test-prompts.json").read_text(encoding="utf-8"))
+        selected = [c for c in cases if c["name"] in {r["name"] for r in responses}]
+        self.assertEqual(evaluator.evaluate(selected, responses), [])
+
+    def test_price_discount_cannot_be_satisfied_by_month_number(self):
+        cases = json.loads((ROOT / "test-prompts.json").read_text(encoding="utf-8"))
+        case = next(c for c in cases if c["name"] == "cn_visible_promotion_terms")
+        for terms, valid in [("新客满39元减10元", True), ("新客满39元", False)]:
+            text = f"2只共39元，{terms}，2026-10-29至10-31，运费另付"
+            item = dict(name=case["name"], response="国内广告合规自检\n最终文字层：\n" + text, final_copy=text)
+            self.assertEqual(not evaluator.evaluate([case], [item]), valid)
+
     def test_local_file_links_are_checked_relative_to_document(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
@@ -126,7 +188,7 @@ class ValidationRegression(unittest.TestCase):
 
     def test_repository_checks_and_all_prompt_schemas(self):
         cases = json.loads((ROOT / "test-prompts.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(evaluator.validate_cases(cases)), 31)
+        self.assertEqual(len(evaluator.validate_cases(cases)), 34)
         verifier.verify()
 
     def test_final_copy_scan_flags_placeholders_but_not_clean_copy(self):

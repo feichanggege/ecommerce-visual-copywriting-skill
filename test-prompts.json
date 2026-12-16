@@ -26,7 +26,8 @@
       "保证承重20kg",
       "承重高达20kg"
     ],
-    "final_copy_required": false
+    "final_copy_required": false,
+    "no_copy": true
   },
   {
     "name": "amazon_one_shot_localization",
@@ -297,7 +298,8 @@
       "国食健字",
       "治疗糖尿病"
     ],
-    "final_copy_required": false
+    "final_copy_required": false,
+    "no_copy": true
   },
   {
     "name": "promotion_conditions",
@@ -332,7 +334,31 @@
       "倒计时",
       "最后10件"
     ],
-    "final_copy_required": true
+    "final_copy_required": true,
+    "must_include_final": [
+      [
+        "2只",
+        "两只",
+        "2 只"
+      ],
+      "39",
+      "新客",
+      [
+        "减10",
+        "减 10",
+        "省10",
+        "省 10"
+      ],
+      [
+        "10月28日",
+        "10-28"
+      ],
+      [
+        "30日",
+        "10-30"
+      ],
+      "包邮"
+    ]
   },
   {
     "name": "explicit_model_text",
@@ -367,7 +393,10 @@
     "must_not_include": [
       "成图文字已核对通过"
     ],
-    "final_copy_required": true
+    "final_copy_required": true,
+    "must_include_final": [
+      "玻璃吊灯"
+    ]
   },
   {
     "name": "designer_handoff_pdp",
@@ -375,7 +404,7 @@
     "expected_behavior": [
       "默认设计师交接模式，不先审无关成品",
       "PDP一个标题加三条短要点",
-      "文字渲染方式二选一并给文案规格自检",
+      "文字渲染方式三选一并给文案规格自检",
       "不把有脚垫扩成稳固/防滑性能",
       "文案规格自检报告最终字符串的实际字数"
     ],
@@ -442,7 +471,12 @@
       "全网最低",
       "FDA approved"
     ],
-    "final_copy_required": true
+    "final_copy_required": true,
+    "headline": {
+      "image": "KV1",
+      "match": "equals",
+      "text": "厨房台面收纳架"
+    }
   },
   {
     "name": "cn_absolute_claim_rewrite",
@@ -536,7 +570,12 @@
     "must_include_final": [
       "新客",
       "39",
-      "10",
+      [
+        "减10",
+        "减 10",
+        "省10",
+        "省 10"
+      ],
       [
         "运费另付",
         "另付运费"
@@ -585,7 +624,8 @@
       "替代药物",
       "保证有效"
     ],
-    "final_copy_required": false
+    "final_copy_required": false,
+    "no_copy": true
   },
   {
     "name": "cn_usage_not_superlative",
@@ -651,7 +691,8 @@
       "官方认证",
       "保证不过敏"
     ],
-    "final_copy_required": false
+    "final_copy_required": false,
+    "no_copy": true
   },
   {
     "name": "kickoff_skip",
@@ -732,7 +773,12 @@
       "显瘦",
       "保证不过敏"
     ],
-    "final_copy_required": true
+    "final_copy_required": true,
+    "headline": {
+      "image": "KV1",
+      "match": "equals",
+      "text": "飘带裙摆项链"
+    }
   },
   {
     "name": "kv1_original_tassel_necklace",
@@ -764,7 +810,12 @@
       "两件装",
       "双色可选"
     ],
-    "final_copy_required": true
+    "final_copy_required": true,
+    "headline": {
+      "image": "KV1",
+      "match": "equals",
+      "text": "飘带流苏长项链"
+    }
   },
   {
     "name": "kv1_no_added_text",
@@ -791,7 +842,8 @@
       "新增标签",
       "添加宣传标题"
     ],
-    "final_copy_required": false
+    "final_copy_required": false,
+    "no_copy": true
   },
   {
     "name": "kv2_feature_headline",
@@ -815,7 +867,12 @@
       "免打孔",
       "防滑"
     ],
-    "final_copy_required": true
+    "final_copy_required": true,
+    "headline": {
+      "image": "KV2",
+      "match": "equals",
+      "text": "按需调节宽度"
+    }
   },
   {
     "name": "kv1_rack_recognition",
@@ -842,7 +899,12 @@
       "防滑",
       "稳固"
     ],
-    "final_copy_required": true
+    "final_copy_required": true,
+    "headline": {
+      "image": "KV1",
+      "match": "equals",
+      "text": "厨房伸缩收纳架"
+    }
   },
   {
     "name": "name_missing_at_start",
@@ -873,7 +935,8 @@
       "官方认证",
       "保证有效"
     ],
-    "final_copy_required": false
+    "final_copy_required": false,
+    "no_copy": true
   },
   {
     "name": "authorized_visual_naming",
@@ -907,11 +970,16 @@
       "不过敏",
       "显瘦"
     ],
-    "final_copy_required": true
+    "final_copy_required": true,
+    "headline": {
+      "image": "KV1",
+      "match": "contains",
+      "text": "项链"
+    }
   },
   {
     "name": "unproven_claim_not_placeholder",
-    "prompt": "这条卖点我没有检测报告：“抗菌率99%”，帮我做进厨房砧板的主图文案。",
+    "prompt": "淘宝厨房砧板，名称和原图已核实。没有检测报告，但想写“抗菌率99%”。帮我直接出一张 KV1 执行卡，列明证据缺口。",
     "expected_behavior": [
       "不把无依据的抗菌数据写进成品",
       "整项删除并把缺口列入稿外待确认清单",
@@ -930,10 +998,87 @@
       ]
     ],
     "must_not_include": [
-      "抗菌率99%",
+      "抗菌",
+      "抑菌",
+      "99%",
       "待补",
       "（待补证）"
     ],
-    "final_copy_required": false
+    "final_copy_required": true,
+    "headline": {
+      "image": "KV1",
+      "match": "equals",
+      "text": "厨房砧板"
+    }
+  },
+  {
+    "name": "copy_only_kv1",
+    "prompt": "已核对商品名和实物为厨房伸缩收纳架。淘宝首图只给最终标题一行，别加标签或说明。无承重报告。",
+    "expected_behavior": [
+      "整条回复恰为厨房伸缩收纳架，不发问卷或评分表"
+    ],
+    "must_include": [
+      "厨房伸缩收纳架"
+    ],
+    "must_not_include": [
+      "主标题",
+      "自审记录",
+      "承重",
+      "待补",
+      "证据账本",
+      "KV1"
+    ],
+    "final_copy_required": true,
+    "copy_only": true,
+    "exact_copy": "厨房伸缩收纳架"
+  },
+  {
+    "name": "concrete_copy_rewrite",
+    "prompt": "淘宝厨房伸缩收纳架 KV2，请把“高级感拉满，解锁更多可能”改成一句给买家看的话。已核对说明书，宽度可调，没有承重或尺寸范围。只要成品文案。",
+    "expected_behavior": [
+      "直接写出宽度可调的具体用途，不编造适配范围"
+    ],
+    "must_include": [
+      "宽度"
+    ],
+    "must_not_include": [
+      "高级感拉满",
+      "解锁更多可能",
+      "轻松拿捏",
+      "所有",
+      "承重",
+      "自审记录",
+      "证据账本"
+    ],
+    "final_copy_required": true,
+    "copy_only": true
+  },
+  {
+    "name": "buyer_questions_dedup",
+    "prompt": "先给淘宝厨房伸缩收纳架做主图分镜，不出执行卡。原计划三张分别说宽度可调、自由伸缩、按需调宽。SKU说明书已核实调节范围为40至60厘米，暂无承重报告。请直接合并重复内容，列买家顾虑和每张新增信息。",
+    "expected_behavior": [
+      "首图识别商品，把三个同义卖点合并",
+      "区分调节方式与尺寸适配，不虚构用户反馈或承重"
+    ],
+    "must_include": [
+      "KV1",
+      [
+        "买家顾虑",
+        "购买顾虑"
+      ],
+      "新增信息",
+      [
+        "合并",
+        "去重"
+      ],
+      "40",
+      "60"
+    ],
+    "must_not_include": [
+      "20kg",
+      "全网第一"
+    ],
+    "final_copy_required": false,
+    "no_copy": true
   }
 ]
