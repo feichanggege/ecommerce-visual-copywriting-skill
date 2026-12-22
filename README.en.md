@@ -2,7 +2,35 @@
 
 Turn product photos and verified specifications into on-image copy, product galleries, PDPs and Amazon A+ briefs. Request one headline or a full designer handoff.
 
-[中文](README.md) · **English** | [Quick Start](#quick-start) · [Examples](#examples) · [Platforms](#platforms) · [Safety](#safety)
+[中文](README.md) · **English** | [Quick Start](#start-in-30-seconds) · [Examples](#examples) · [Platforms](#platforms) · [Safety](#safety)
+
+<p align="center"><img src="assets/hero.en.svg" width="100%" alt="E-commerce Visual Skill: product material in; storyboard, copy, image prompts and compliance check out"></p>
+
+<p align="center"><a href="https://github.com/feichanggege/ecommerce-visual-copywriting-skill/stargazers"><img src="https://img.shields.io/github/stars/feichanggege/ecommerce-visual-copywriting-skill?style=flat-square&label=Stars" alt="Stars"></a> <a href="https://github.com/feichanggege/ecommerce-visual-copywriting-skill/actions/workflows/verify.yml"><img src="https://github.com/feichanggege/ecommerce-visual-copywriting-skill/actions/workflows/verify.yml/badge.svg" alt="Verify"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="License"></a> <img src="https://img.shields.io/badge/Works%20with-Claude%20Code%20%7C%20Codex%20%7C%20Claude.ai-blue?style=flat-square" alt="Works with"></p>
+
+## Start in 30 seconds
+
+1. Run the installation command.
+
+   ```bash
+   npx skills add feichanggege/ecommerce-visual-copywriting-skill
+   ```
+
+2. Share product photos and specs. Give the name or authorize a descriptive one. Try “Plan an Amazon US gallery for this kitchen rack.”
+3. Answer or skip the optional questions. With sufficient evidence, get a storyboard, copy and image prompts. If key evidence is missing, review the storyboard and gaps together first.
+
+[Manual installation](#installation-options) for Codex, Claude Code, the Claude plugin marketplace and Claude.ai.
+
+## What it fixes
+
+| Common problem | With this skill |
+|---|---|
+| The first image is a mood line; nobody knows what is for sale | The product is named first |
+| Five images repeat one selling point | Each frame answers a different buyer concern |
+| Internal notes end up on the finished image | Gaps stay outside the copy and are scanned for |
+| Certificates, sales or effects appear from nowhere | Claims are logged with evidence or dropped |
+
+Star the repo if it helps, or [open an issue](https://github.com/feichanggege/ecommerce-visual-copywriting-skill/issues) if it does not.
 
 ## Can a shopper name the product?
 
@@ -15,14 +43,6 @@ Turn product photos and verified specifications into on-image copy, product gall
 The revised Chinese headline keeps the supplied name and identifies the product without relying on a caption. The English wording illustrates its meaning. No metal, fit or performance claim has been added.
 
 [See the headline comparison](assets/showcase-output.svg) · [Two original names](examples/README.md#example-7首图先说商品保留原始名字)
-
-## Quick Start
-
-```bash
-npx skills add feichanggege/ecommerce-visual-copywriting-skill
-```
-
-[Manual installation](#installation-options) for Codex, Claude Code, the Claude plugin marketplace and Claude.ai.
 
 ## Examples
 
@@ -67,6 +87,10 @@ Keep the demonstration and measured range distinct. The numbers apply only to th
 
 [Canonical skill](SKILL.md) · [English rules](SKILL.en.md) · [Copy quality](references/copy-quality-rules.md)
 
+## Optional kickoff questionnaire
+
+Before planning, the skill asks once about platform, scope, audience, selling points, style, price and promotion, must-keep or banned elements, on-image text and reference material. Known answers are not asked again; skip it or say "just do it" and labeled defaults apply.
+
 ## Platforms
 
 | China | Cross-border / DTC |
@@ -82,27 +106,21 @@ Keep the demonstration and measured range distinct. The numbers apply only to th
 
 ## Showcase
 
-Open any image for the full reference. The durian draft predates the evidence review. Its origin and cultivar claims lack original supporting material.
+Visual style references; open an image for the full size.
 
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="50%">
-        <a href="assets/showcase/musang-king-durian-main.jpg"><img src="assets/showcase/thumbs/musang-king-durian-main-thumb.jpg" alt="Complete portrait durian artwork, with no thumbnail crop" width="202"></a><br>
-        <strong>Durian · draft for review</strong>
-      </td>
-      <td align="center" width="50%">
-        <a href="assets/showcase/figure-multi-angle.jpg"><img src="assets/showcase/thumbs/figure-multi-angle-thumb.jpg" alt="Multi-angle product view" width="360"></a><br>
+      <td align="center" width="33%">
+        <a href="assets/showcase/figure-multi-angle.jpg"><img src="assets/showcase/thumbs/figure-multi-angle-thumb.jpg" alt="Multi-angle product view" width="260"></a><br>
         <strong>Multi-angle Product View</strong>
       </td>
-    </tr>
-    <tr>
-      <td align="center" width="50%">
-        <a href="assets/showcase/figure-desktop-scene.jpg"><img src="assets/showcase/thumbs/figure-desktop-scene-thumb.jpg" alt="Lifestyle detail module" width="360"></a><br>
+      <td align="center" width="33%">
+        <a href="assets/showcase/figure-desktop-scene.jpg"><img src="assets/showcase/thumbs/figure-desktop-scene-thumb.jpg" alt="Lifestyle detail module" width="260"></a><br>
         <strong>Lifestyle Detail Module</strong>
       </td>
-      <td align="center" width="50%">
-        <a href="assets/showcase/lumina-pendant-lamp.jpg"><img src="assets/showcase/thumbs/lumina-pendant-lamp-thumb.jpg" alt="Material and lighting" width="360"></a><br>
+      <td align="center" width="33%">
+        <a href="assets/showcase/lumina-pendant-lamp.jpg"><img src="assets/showcase/thumbs/lumina-pendant-lamp-thumb.jpg" alt="Material and lighting" width="260"></a><br>
         <strong>Material & Lighting</strong>
       </td>
     </tr>
@@ -150,7 +168,6 @@ It contains one `ecommerce-visual-copywriting/` folder with the runtime files, e
 
 ## Verification and contributions
 
-[![Verify](https://github.com/feichanggege/ecommerce-visual-copywriting-skill/actions/workflows/verify.yml/badge.svg)](https://github.com/feichanggege/ecommerce-visual-copywriting-skill/actions/workflows/verify.yml)
 [![skills.sh](https://skills.sh/b/feichanggege/ecommerce-visual-copywriting-skill)](https://skills.sh/feichanggege/ecommerce-visual-copywriting-skill)
 
 ```bash
@@ -158,6 +175,6 @@ python tools/verify-skill.py
 python -m unittest discover -s tests -v
 ```
 
-[34 scenarios](test-prompts.json) · [Transcript format](examples/README.md#自动检查实际输出) · [Contributing](CONTRIBUTING.md) · [Workflow](.github/workflows/verify.yml) · [Changelog](CHANGELOG.md) · [MIT](LICENSE)
+[34 scenarios](test-prompts.json) · [Transcript format](examples/README.md#自动检查实际输出) · [Chinese share image](assets/social-preview.png) · [Contributing](CONTRIBUTING.md) · [Workflow](.github/workflows/verify.yml) · [Changelog](CHANGELOG.md) · [MIT](LICENSE)
 
 The [v3.0.0 release](https://github.com/feichanggege/ecommerce-visual-copywriting-skill/releases/tag/v3.0.0) predates the unreleased changes on this branch.

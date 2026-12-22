@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="E-commerce Visual Skill">
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<rect width="1280" height="640" rx="28" fill="#103c34"/>
+<text x="72" y="112" font-size="64" font-weight="bold" fill="#fffaf0">E-commerce Visual Skill</text>
+<text x="74" y="170" font-size="30" fill="#e3eee6">From product material to a gallery brief you can execute</text>
+<text x="74" y="246" font-size="26" fill="#f5d796">You give</text>
+<text x="634" y="246" font-size="26" fill="#f5d796">You get</text>
+<rect x="72" y="270" width="420" height="68" rx="14" fill="none" stroke="#e4ba78" stroke-width="2"/>
+<text x="100" y="314" font-size="30" fill="#fffaf0">Product photos</text>
+<rect x="72" y="354" width="420" height="68" rx="14" fill="none" stroke="#e4ba78" stroke-width="2"/>
+<text x="100" y="398" font-size="30" fill="#fffaf0">Specs / certificates</text>
+<rect x="72" y="438" width="420" height="68" rx="14" fill="none" stroke="#e4ba78" stroke-width="2"/>
+<text x="100" y="482" font-size="30" fill="#fffaf0">One request</text>
+<path d="M516 388 H600 M578 366 L602 388 L578 410" fill="none" stroke="#f5d796" stroke-width="6" stroke-linecap="round"/>
+<rect x="632" y="270" width="576" height="52" rx="12" fill="#f7f1e6"/>
+<text x="660" y="306" font-size="28" font-weight="bold" fill="#103c34">Storyboard</text>
+<rect x="632" y="333" width="576" height="52" rx="12" fill="#f7f1e6"/>
+<text x="660" y="369" font-size="28" font-weight="bold" fill="#103c34">On-image copy</text>
+<rect x="632" y="396" width="576" height="52" rx="12" fill="#f7f1e6"/>
+<text x="660" y="432" font-size="28" font-weight="bold" fill="#103c34">Image prompts</text>
+<rect x="632" y="459" width="576" height="52" rx="12" fill="#f7f1e6"/>
+<text x="660" y="495" font-size="28" font-weight="bold" fill="#103c34">Ad compliance check</text>
+<text x="72" y="572" font-size="30" font-weight="bold" fill="#f5d796">Unsupported claims stay out</text>
+<text x="72" y="614" font-size="23" fill="#b9d0c4">Taobao · JD · Pinduoduo · Douyin · Xiaohongshu · Amazon · Shopify</text>
+</g>
+</svg>

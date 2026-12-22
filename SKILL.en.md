@@ -27,7 +27,7 @@ The kickoff questionnaire (Step 0) is not a checkpoint: preference items are opt
 Use when critical evidence or direction is missing, or the user asks for strategy/storyboard before execution.
 
 1. Deliver the visual strategy, evidence ledger and evidence gaps together.
-2. Deliver the supported storyboard; mark unresolved parts rather than inventing scene details.
+2. Deliver the supported storyboard. List gaps outside the copy and do not invent scene details.
 3. Once the preliminary product-name check is resolved, **pause once, after the Storyboard**, combining necessary evidence requests and direction review. After confirmation, proceed to execution and quality gates without per-image approvals.
 
 ### One-shot
@@ -88,17 +88,7 @@ When the questionnaire applies, send **one** preference questionnaire before sta
 - One round only. Once naming is resolved, after any complete or partial reply proceed without re-asking the same preference dimension; gaps that block compliance or product identity (missing certificates, missing product photos) are listed outside the copy, not asked again.
 - Label default assumptions explicitly in the plan.
 
-| # | Dimension | Ask | Default if unanswered |
-|---|---|---|---|
-| 1 | Platform / market | Taobao/Tmall, JD, Pinduoduo, Douyin Shop, Xiaohongshu, WeChat Channels, Amazon, Shopify… | Infer from materials; else a Taobao/Tmall main-image set |
-| 2 | Scope | How many main images, PDP, Listing/A+, image prompts needed? | About 5 main images, each with execution card and prompt |
-| 3 | Audience & scene | Who buys, where, when | Infer from materials, labeled as assumption |
-| 4 | Core selling points | The 1–3 points to lead with; which have certificates, tests or parameters | Distill top 3 from materials |
-| 5 | Style & tone | Minimal premium, lifestyle seeding, direct promotion, national-style, tech…; references or competitors | Category and platform convention |
-| 6 | Price & promotion | Positioning; any campaign, gift or bundle | No price or promotion messaging |
-| 7 | Must keep / avoid | Brand colors, logo, fixed structure, banned words, unwanted elements | Product photos prevail; default Negative Constraints |
-| 8 | On-image text | Post-production type, no added text at all, or a short model-rendered headline | Layout-reserved; no model-rendered text |
-| 9 | Reference material | Product/packaging photos, opportunity or competitor analysis, brand guide | Text description only; no invented appearance |
+Dimensions (default if unanswered): platform/market (infer from materials, else a Taobao/Tmall main-image set); scope (about 5 main images with cards and prompts); audience and scene (inferred, labeled as assumption); core selling points and their evidence (distilled from materials); style and references (category/platform convention); price and promotion (none); must-keep/avoid (product photos prevail); on-image text (layout-reserved, typeset later); product/packaging photos, competitor or brand material (never invent appearance).
 
 A selling point supplied verbally is logged as "user-stated". Without original documents or test evidence it remains Needs proof; being asked or answered does not upgrade it to Verified.
 
@@ -311,21 +301,7 @@ Check word limits, rendering responsibilities, disclaimer placement and mobile p
 
 ### Self-review record (standard and professional detail)
 
-Append to formal work. Keep review internal for copy only.
-
-```markdown
-### Self-review record
-| Dimension | Score | Evidence (one sentence: which required conditions are met) | Rewritten |
-|---|---|---|---|
-| Evidence & compliance | 85 | … | none |
-| Conversion logic | 82 | … | rewrote KV3 headline |
-| Visual hierarchy | 80 | … | none |
-| Consistency | 84 | … | none |
-| Executability | 83 | … | none |
-- Mechanical checks: scan-final-copy passed / count-copy verified / no execution tool, not run
-- Rewrite rounds: 0 / 1 / 2
-- Items below threshold: none (or dimension, reason, materials needed)
-```
+After the final draft, append the self-review record from section 9 of `references/output-contracts.md`: score and evidence per applicable dimension, rewrites, mechanical checks, rewrite rounds and items below threshold. Copy-only delivery reviews internally and adds no record to the copy.
 
 ## Compliance and currency
 
@@ -335,17 +311,10 @@ Read `references/compliance-rules.md` for compliance work and locate official so
 
 Before writing or revising main-image/PDP copy for mainland China on Taobao/Tmall, JD, Pinduoduo, Douyin Shop, Xiaohongshu, WeChat Channels/WeChat Shop or similar surfaces, **read section 10 of `references/compliance-rules.md`** and check the applicable PRC Advertising Law sources. Target market determines the rules regardless of output language.
 
-- Establish the product category and permitted claims before converting materials into benefits. Do not copy unlawful or misleading source wording. Reference fidelity does not excuse problematic packaging claims: flag the blocker and obtain compliant assets without silently altering the product.
-- Default China marketing copy excludes absolute superlatives such as “国家级、最高级、最佳”, unsupported leadership/uniqueness/lowest-price claims and medical-effect promises. Do not evade restrictions with homophones, pinyin, split characters, symbols or visual implications. For a potentially substantiated exception, provide a plain factual alternative and put the original outside final copy for human review. Human review cannot authorize a prohibited claim. Distinguish objective instructions such as “第一步” from superiority marketing; do not ban individual characters mechanically.
-- Ledger the evidence for numbers, reports, rankings and comparisons, then check legal permissibility. **Required citation sources, sample/conditions, scope and validity belong in consumer-visible text**, not only the ledger. Distinguish advertiser self-tests from external citations; AI-generated data is not verified evidence.
-- Prices, gifts, promotions and service promises must match confirmed terms. Keep material conditions beside the claim, not hidden in low-contrast small print or an “actual product prevails” disclaimer. Check patent/certification scope and endorsement/testimonial rights; invent no official approval.
-- Ordinary goods cannot use disease-treatment claims or wording that confuses them with drugs/devices. If statutory ad approval is required but missing, provide a verification checklist and non-publishable structure only. Do not freely edit an approved advertisement; preserve applicable mandatory statements.
-- Every card includes a **China advertising compliance check**, with a separate final text layer and risk/source notes. Blocked or pending-human-review claims are not publishable. Continue supported portions; image acceptance remains pending until inspected. Do not promise Advertising Law certification or platform approval.
-
-- A disclaimer cannot repair an impermissible claim.
-- Absolute, comparison, price, certification, health, efficacy and review claims depend on evidence and target market.
-- Ordinary food, health food/supplements, medical devices, care products and children's goods require different claim boundaries.
-- Laws, platform rules and category requirements change; prefer current official documents when available. This framework is not legal advice.
+- Fix the product category and permitted claims before writing benefits; never copy unlawful wording from materials or packaging, flag it as a blocker.
+- No absolute superlatives, unsupported leadership/lowest-price claims or medical-effect promises by default, and no evasion through homophones, split characters, symbols or imagery. A disclaimer cannot legalize an impermissible claim.
+- Keep citation sources, conditions, price and offer thresholds consumer-visible. If statutory ad approval is required but missing, deliver only a verification checklist and a non-publishable structure.
+- Every card carries a **China advertising compliance check**, with the final text layer separate from risk notes; never promise approval.
 
 ## Reference loading
 
@@ -359,30 +328,14 @@ Before writing or revising main-image/PDP copy for mainland China on Taobao/Tmal
 
 ## Key failure modes
 
-- **Generic and repetitive copy**: apply the category swap test and merge frames with no new decision information.
 - **Over-questioning**: questions continue beyond the kickoff questionnaire, or the same dimension is asked repeatedly. Proceed on the default assumptions.
-- **Skipping an applicable questionnaire**: platform, style, selling points or similar dimensions are clearly missing, yet neither a questionnaire nor labeled assumptions appear.
-- **Mechanical checkpoints**: forcing stops despite one-shot intent. Follow the selected mode.
 - **Fixed five images**: padding an image set without decision tasks. Adapt count.
-- **Selling-point overload**: multiple purchase reasons per image. Use one primary task.
 - **Feature-only first image**: mood or form replaces the product name. Identify the confirmed name/category in KV1 before secondary features; for no-text images, check the product itself is recognizable.
 - **Starting without a name**: omitting the name or presenting a guess as an original before asking. Resolve user-supplied versus authorized image-based naming at the start and record its source.
-- **Outdated policy**: presenting historical practice as current requirements. Verify official sources.
-- **Keyword-only compliance**: deleting words without checking the underlying claim. Review fact -> evidence -> consumer interpretation.
 - **Literal localization**: translating without adapting purchase reasoning, units and context.
-- **Reference drift**: changing packaging/structure for aesthetics. Preserve real product identity.
 - **Example treated as proof**: sample artwork does not substantiate its own claims. Check original materials.
-- **All text handed to the model**: long text is error-prone. Choose one method per card; default to Layout-reserved, with model rendering only for explicitly requested short text followed by character-by-character review.
 - **Copy overload**: headline, support, tags and disclaimers crowd one image. Cut or split according to the copy specifications, never shrink to fit.
-- **Promotion fabrication**: no evidence means no invented reference price, lowest-price claim, time limit, inventory urgency, discount or gift.
 - **Evidence mistaken for legality**: copying a documented claim or changing characters without removing a prohibited medical/guarantee meaning. Check category and legal restrictions first; make citation conditions visible.
-- **Producer's viewpoint**: leading with construction, parameters and proof before why the buyer should care. Organize by the buyer's decision order.
-- **Working draft as deliverable**: placeholders and internal notes printed on finished images. Scan before delivery and delete missing items entirely.
-- **Inference as fact**: guessing process from the image, or copying merchant claims without checking the photo. Use the materials' wording; when it conflicts with the real item, the item prevails.
-- **Reference as decoration**: reading the material but still writing around the product, learning only surface ornament. Distill hard constraints before writing.
-- **Ignoring downstream use**: delivering concept descriptions instead of executable input. Prompts must be self-contained, complete and explicit about what is forbidden.
-- **Skipping self-review**: skipping internal checks or omitting a required formal self-review record, or omitting it for "one-shot" or "no interruptions" requests. Self-review must be done before delivery.
-- **Rubber-stamp self-review**: writing "all pass" without evidence or inventing score differences. State the required conditions met; equal evidence may receive equal scores. Never mark unseen renders accepted.
 
 ---
 

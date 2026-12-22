@@ -4,7 +4,8 @@
 
 ### Changed
 
-- Lead the bilingual README with a headline revision based on the supplied product name. Keep the durian artwork as a clearly labeled example for review.
+- Slim both SKILL entry points by removing rules duplicated in `references/`; document the kickoff questionnaire in the READMEs and drop the unverified durian draft from the showcase.
+- Show a headline revision based on the supplied product name in both READMEs. Keep the durian artwork as a clearly labeled example for review.
 - Separate delivery depth from workflow mode. Copy-only requests keep applicable checks internal. Include buyer concerns, per-frame information gain, set-wide deduplication and a category swap test in planning and review.
 - Treat no-added-text placements as a distinct option. Preserve real packaging and keep the added text layer empty.
 
@@ -28,6 +29,7 @@
 
 ### Added
 
+- Bilingual README banners, a downloadable Chinese share image, quick start and a problem/solution table.
 - Seven behavioral scenarios for the two original necklace names, no-added-text KV1, later feature images non-jewelry recognition, missing-name kickoff and authorized image-based naming; lexical markers require manual headline/visual review.
 - Kickoff questionnaire: one optional round (platform, scope, audience, selling points, style, price/promotion, must-keep/avoid, on-image text, references) with stated defaults; preferences may use defaults, while missing product names require user input or naming authorization, and verbal selling points stay Needs proof.
 - Universal copy-quality rules: delivery-ready final copy, inference-is-not-fact, self-contained image prompts, selling-point voice, information gain, numbers with perception, consumer language, answerable questions, clarifications in place, decision-order information and distilling reference material into hard constraints. Detailed rules in `references/copy-quality-rules.md`; jewelry notes in `references/category-notes.md`.

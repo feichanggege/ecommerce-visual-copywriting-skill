@@ -1,5 +1,7 @@
 # 榴莲样稿：从一句话到执行卡
 
+[![被审查的旧稿](https://raw.githubusercontent.com/feichanggege/ecommerce-visual-copywriting-skill/main/assets/showcase/thumbs/musang-king-durian-main-thumb.jpg)](https://github.com/feichanggege/ecommerce-visual-copywriting-skill/blob/main/assets/showcase/musang-king-durian-main.jpg)
+
 这是基于仓库既有展示图制作的**教学复盘**，不是历史真实对话或本次模型生图记录。只有成图，没有原商品资料，不能反过来把图片里的文字当作商品事实。
 
 ## 用户一句话输入

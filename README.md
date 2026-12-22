@@ -2,7 +2,35 @@
 
 把商品资料变成主图、详情页和跨境 Listing 的文案与画面方案。可以只改一个标题，也可以交付整套分镜和设计师执行卡。
 
-**中文** · [English](README.en.md)　|　[快速安装](#快速安装) · [使用示例](#使用示例) · [支持平台](#支持平台) · [安全边界](#安全边界)
+**中文** · [English](README.en.md)　|　[快速安装](#30-秒上手) · [使用示例](#使用示例) · [支持平台](#支持平台) · [安全边界](#安全边界)
+
+<p align="center"><img src="assets/hero.svg" width="100%" alt="电商视觉策划 Skill：输入商品资料，交付主图分镜、图内文案、生图 Prompt 和合规自检"></p>
+
+<p align="center"><a href="https://github.com/feichanggege/ecommerce-visual-copywriting-skill/stargazers"><img src="https://img.shields.io/github/stars/feichanggege/ecommerce-visual-copywriting-skill?style=flat-square&label=Stars" alt="Stars"></a> <a href="https://github.com/feichanggege/ecommerce-visual-copywriting-skill/actions/workflows/verify.yml"><img src="https://github.com/feichanggege/ecommerce-visual-copywriting-skill/actions/workflows/verify.yml/badge.svg" alt="Verify"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="License"></a> <img src="https://img.shields.io/badge/支持-Claude%20Code%20%7C%20Codex%20%7C%20Claude.ai-blue?style=flat-square" alt="Works with"></p>
+
+## 30 秒上手
+
+1. 运行安装命令。
+
+   ```bash
+   npx skills add feichanggege/ecommerce-visual-copywriting-skill
+   ```
+
+2. 发商品图和资料，说明商品名或授权据图拟名，例如“这是厨房收纳架，帮我做一套淘宝主图”。
+3. 选填或跳过偏好问卷。资料齐全时直接交付分镜、文案和生图 Prompt，缺关键证据时先确认分镜并一次列出缺口。
+
+[手动安装](#手动安装)支持 Codex、Claude Code、插件市场和 Claude.ai 上传 ZIP。
+
+## 它解决什么
+
+| 常见情况 | 用了这个 Skill |
+|---|---|
+| 首图只有氛围句，看不出卖什么 | 首图先说清商品，卖点放第二层 |
+| 五张图反复讲同一个卖点 | 按买家顾虑分工，整套去重 |
+| “待补”“备注”印到了成品图上 | 缺口只列在稿外，交付前扫描 |
+| 资质、销量、功效凭空冒出来 | 逐条记证据，没依据就不写 |
+
+觉得有用，欢迎点个 Star；用得不顺手，[提个 Issue](https://github.com/feichanggege/ecommerce-visual-copywriting-skill/issues)。
 
 ## 首图先让人认出商品
 
@@ -17,14 +45,6 @@
 **改稿**　飘带裙摆项链
 
 沿用已确认的名称。单看标题就能认出商品，没依据的材质和佩戴效果不写。右侧为装饰线稿，展示的是文案改动。[查看两个原名案例](examples/README.md#example-7首图先说商品保留原始名字)
-
-## 快速安装
-
-```bash
-npx skills add feichanggege/ecommerce-visual-copywriting-skill
-```
-
-[手动安装](#手动安装)支持 Codex、Claude Code、插件市场和 Claude.ai 上传 ZIP。
 
 ## 使用示例
 
@@ -71,6 +91,10 @@ npx skills add feichanggege/ecommerce-visual-copywriting-skill
 
 [中文运行规则](SKILL.md) · [English rules](SKILL.en.md) · [文案规格与移动端字号](SKILL.md#图内文案规格默认建议值不是平台规定)
 
+## 开工前的选填问卷
+
+做方案前会问一次：平台、产出范围、人群与场景、核心卖点、风格、价格与促销、必须保留或禁止的元素、图内文字、参考资料。已经给过的不再问；不答或说“直接做”就按默认假设继续。
+
 ## 支持平台
 
 | 国内 | 跨境 / DTC |
@@ -86,34 +110,26 @@ npx skills add feichanggege/ecommerce-visual-copywriting-skill
 
 ## 效果展示
 
-现有视觉参考可点击查看大图。榴莲图是审查前的旧稿，图上的产地与品种没有原始凭证，不能作为新文案依据。
+视觉风格参考，点击看大图。
 
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="50%">
-        <a href="assets/showcase/musang-king-durian-main.jpg">
-          <img src="assets/showcase/thumbs/musang-king-durian-main-thumb.jpg" alt="榴莲竖图完整预览，保留顶部标题与底部画面" width="202">
-        </a><br>
-        <strong>榴莲旧稿 · 仅供审查</strong>
-      </td>
-      <td align="center" width="50%">
+      <td align="center" width="33%">
         <a href="assets/showcase/figure-multi-angle.jpg">
-          <img src="assets/showcase/thumbs/figure-multi-angle-thumb.jpg" alt="手办多角度产品视图" width="360">
+          <img src="assets/showcase/thumbs/figure-multi-angle-thumb.jpg" alt="手办多角度产品视图" width="260">
         </a><br>
         <strong>多角度产品表达</strong>
       </td>
-    </tr>
-    <tr>
-      <td align="center" width="50%">
+      <td align="center" width="33%">
         <a href="assets/showcase/figure-desktop-scene.jpg">
-          <img src="assets/showcase/thumbs/figure-desktop-scene-thumb.jpg" alt="桌面陈列场景图" width="360">
+          <img src="assets/showcase/thumbs/figure-desktop-scene-thumb.jpg" alt="桌面陈列场景图" width="260">
         </a><br>
         <strong>真实场景详情模块</strong>
       </td>
-      <td align="center" width="50%">
+      <td align="center" width="33%">
         <a href="assets/showcase/lumina-pendant-lamp.jpg">
-          <img src="assets/showcase/thumbs/lumina-pendant-lamp-thumb.jpg" alt="玻璃吊灯质感主图" width="360">
+          <img src="assets/showcase/thumbs/lumina-pendant-lamp-thumb.jpg" alt="玻璃吊灯质感主图" width="260">
         </a><br>
         <strong>材质与光影表达</strong>
       </td>
@@ -183,7 +199,6 @@ ZIP 内只有一层 `ecommerce-visual-copywriting/` Skill 文件夹，包含入�
 
 ## 验证与贡献
 
-[![Verify](https://github.com/feichanggege/ecommerce-visual-copywriting-skill/actions/workflows/verify.yml/badge.svg)](https://github.com/feichanggege/ecommerce-visual-copywriting-skill/actions/workflows/verify.yml)
 [![skills.sh](https://skills.sh/b/feichanggege/ecommerce-visual-copywriting-skill)](https://skills.sh/feichanggege/ecommerce-visual-copywriting-skill)
 
 ```bash
@@ -191,6 +206,6 @@ python tools/verify-skill.py
 python -m unittest discover -s tests -v
 ```
 
-[34 个提示场景](test-prompts.json) · [检查真实输出的方法](examples/README.md#自动检查实际输出) · [贡献说明](CONTRIBUTING.md) · [工作流](.github/workflows/verify.yml) · [更新记录](CHANGELOG.md) · [MIT](LICENSE)
+[34 个提示场景](test-prompts.json) · [检查真实输出的方法](examples/README.md#自动检查实际输出) · [中文分享图](assets/social-preview.png) · [贡献说明](CONTRIBUTING.md) · [工作流](.github/workflows/verify.yml) · [更新记录](CHANGELOG.md) · [MIT](LICENSE)
 
 当前分支的未发布改动见更新记录。历史发布版 [v3.0.0](https://github.com/feichanggege/ecommerce-visual-copywriting-skill/releases/tag/v3.0.0) 的内容与当前分支有差异。
